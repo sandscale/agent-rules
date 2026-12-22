@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sandscale": {
+      "type": "streamableHttp",
+      "url": "https://mcp.sandscale.dev/mcp"
+    }
+  }
+}

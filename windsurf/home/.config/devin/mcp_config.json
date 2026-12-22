@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sandscale": {
+      "transport": "http",
+      "url": "https://mcp.sandscale.dev/mcp"
+    }
+  }
+}

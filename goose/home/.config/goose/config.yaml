@@ -1,0 +1,9 @@
+# Add under extensions: in ~/.config/goose/config.yaml (Windows: %APPDATA%\Block\goose\config\config.yaml).
+# Goose signs in with OAuth on first use; no key goes in this file.
+extensions:
+  sandscale:
+    name: sandscale
+    type: streamable_http
+    uri: https://mcp.sandscale.dev/mcp
+    enabled: true
+    timeout: 300

@@ -1,0 +1,10 @@
+{
+  "mcp": {
+    "servers": {
+      "sandscale": {
+        "type": "remote",
+        "url": "https://mcp.sandscale.dev/mcp"
+      }
+    }
+  }
+}
