@@ -32,9 +32,12 @@ From your project folder, with this repository cloned next to it (`git clone htt
 | Kiro | copy `kiro/.kiro/steering/sandscale.md` to `.kiro/steering/` | merge `kiro/home/.kiro/settings/mcp.json` into `~/.kiro/settings/mcp.json` | when Kiro asks |
 | Antigravity | copy `antigravity/.agents/rules/sandscale.md` to `.agents/rules/` | merge `antigravity/home/.gemini/config/mcp_config.json` into `~/.gemini/config/mcp_config.json` | when Antigravity asks |
 | Cursor (rule and MCP only) | copy `cursor/.cursor/rules/sandscale.mdc` to `.cursor/rules/` | merge `cursor/home/.cursor/mcp.json` into `~/.cursor/mcp.json` | Connect on `sandscale` in Cursor's MCP settings |
+| Zed | paste `agents_md/AGENTS.md` into `AGENTS.md` (Zed uses the first of `.rules`, `.cursorrules`, `.windsurfrules`, `.clinerules`, `.github/copilot-instructions.md`, `AGENT.md`, `AGENTS.md`; if your project has one of the earlier files, paste the section there) | add the `sandscale` entry of `zed/home/.config/zed/settings.json` under `context_servers` in `~/.config/zed/settings.json` (or Settings, AI, MCP Servers, Add Remote Server, with the URL `https://mcp.sandscale.dev/mcp` and no header). The settings file usually holds comments: edit it by hand in Zed (`zed: open settings file`); do not run it through a JSON tool | Zed asks you to sign in when the server first starts |
 | Any agent that reads AGENTS.md (Codex, Amp, Jules and others) | paste `agents_md/AGENTS.md` into `AGENTS.md` | the agent's own MCP setup, with the address `https://mcp.sandscale.dev/mcp` | the agent's own OAuth sign-in |
 
-Any other MCP client: add the remote (streamable HTTP) server `https://mcp.sandscale.dev/mcp` and sign in with OAuth when the client asks.
+Any other MCP client: `generic/mcp.json` has the `sandscale` entry in the `mcpServers` shape most clients read (`type: http`, `url`). If your client uses another file or key, add a remote (streamable HTTP) server at `https://mcp.sandscale.dev/mcp` and sign in with OAuth when the client asks.
+
+Not here yet: Roo Code and Trae. Neither signs in to a remote MCP server with OAuth today, and Sandscale puts no key in any file.
 
 ## Data
 
