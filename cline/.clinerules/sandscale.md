@@ -4,7 +4,7 @@ Sandscale gives you isolated cloud computers (microVM boxes) through its MCP ser
 
 How: `sandscale_capabilities` once (plan, sizes, templates, network, regions), then `sandbox_create`, `sandbox_upload_folder`, `sandbox_run`, and `sandbox_stop` for every box you started. Find any other operation with `sandscale_search` and run it with `sandscale_read` or `sandscale_call`.
 
-Boxes have no network unless you ask for `allowlist`. Secrets never go through the chat: Vault gives a box its values by reference. This server runs boxes in `us1` only; `eu1` (Europe) is reached with the `sandscale` CLI (`--region eu1`), an SDK or the API, and has limits: boxes up to 4 vCPU, no object storage, no preview links, no desktop.
+Boxes have no network unless you ask: `allowlist` (the organization's hosts and package registries, every plan) or `full` (open web on ports 80 and 443, Pro and up, where offered). For hours left and what ran, read `sandscale_usage_get` and `sandbox_compute_activity_get`. Secrets never go through the chat: Vault gives a box its values by reference. This server runs boxes in `us1` only; `eu1` (Europe) is reached with the `sandscale` CLI (`--region eu1`), an SDK or the API, and has limits: boxes up to 4 vCPU, no object storage, no preview links, no desktop.
 
 The server decides every limit and permission. A refusal says why and what to do next: pass it on to the person; never work around it.
 
