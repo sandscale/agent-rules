@@ -45,7 +45,7 @@ These files are Markdown, JSON and YAML only. They run no code on your computer.
 
 ## Links
 
-- Docs: https://sandscale.dev/docs/guides/connect-claude-chatgpt
+- Docs: https://sandscale.dev/docs/agents
 - Product: https://sandscale.dev/sandboxes/mcp
 - Sign up: https://cloud.sandscale.dev/auth/signup
 - Support: https://sandscale.dev/support
